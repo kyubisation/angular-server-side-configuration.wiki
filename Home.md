@@ -79,7 +79,7 @@ Usage: insert [options] [directory]
 
 Search and replace the placeholder with environment variables (Directory defaults to current working directory)
 
-Options:
+| Options | Description |
 | --- | --- |
 |  -s, --search              | Search environment variables in available .js files (Defaults to false) |
 |  -e, --env <value>         | Add an environment variable to be resolved (default: []) |
