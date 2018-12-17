@@ -81,12 +81,12 @@ Search and replace the placeholder with environment variables (Directory default
 
 | Options | Description |
 | --- | --- |
-|  -s, --search              | Search environment variables in available .js files (Defaults to false) |
-|  -e, --env <value>         | Add an environment variable to be resolved (default: []) |
-|  -p, --placeholder <value> | Set the placeholder to replace with the environment variables (Defaults to <!--CONFIG-->) |
-|  -h, --head                | Insert environment variables into the head tag (after title tag, if available, otherwise before closing head tag) |
-|  --dry                     | Perform the insert without actually inserting the variables |
-|  -h, --help                | output usage information |
+| `-s, --search`              | Search environment variables in available .js files (Defaults to false) |
+| `-e, --env <value>`         | Add an environment variable to be resolved (default: []) |
+| `-p, --placeholder <value>` | Set the placeholder to replace with the environment variables (Defaults to <!--CONFIG-->) |
+| `-h, --head`               | Insert environment variables into the head tag (after title tag, if available, otherwise before closing head tag) |
+| `--dry`                     | Perform the insert without actually inserting the variables |
+| `-h, --help`                | output usage information |
 
 ### Init
 Usage: init [options] [directory]
